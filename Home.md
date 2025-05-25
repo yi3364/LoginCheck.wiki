@@ -35,8 +35,7 @@
 
 | 指令                        | 权限                | 说明                                 |
 |-----------------------------|---------------------|--------------------------------------|
-| /lc                         | -                   | 查询自己身份信息                     |
-| /lc check                   | logincheck.check    | 分页列出所有玩家，                  |
+| /lc check                   | logincheck.check    | 分页列出所有玩家                    |
 | /lc check <玩家名>          | logincheck.check    | 查询指定玩家详细信息                 |
 | /lc check <页码>            | logincheck.check    | 分页浏览玩家列表                     |
 | /lc reload                  | logincheck.reload   | 重载插件配置                         |
